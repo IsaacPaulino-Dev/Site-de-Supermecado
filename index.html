@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperMercado JS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>🛒 SuperMercado JS</h1>
+        <p>Sistema de Caixa</p>
+    </header>
+
+    <main>
+
+        <!-- Produtos -->
+
+        <section class="produtos">
+
+            <h2>Produtos</h2>
+
+            <div id="listaProdutos">
+
+                <!-- Produto -->
+
+                <div class="produto">
+                    <div>
+                        <h3>Arroz</h3>
+                        <p>R$ 25,00</p>
+                    </div>
+
+                    <button class="adicionar" data-id="1">
+                        Adicionar
+                    </button>
+
+                </div>
+
+                <div class="produto">
+                    <div>
+                        <h3>Feijão</h3>
+                        <p>R$ 10,00</p>
+                    </div>
+
+                    <button class="adicionar" data-id="2">
+                        Adicionar
+                    </button>
+
+                </div>
+
+                <div class="produto">
+                    <div>
+                        <h3>Leite</h3>
+                        <p>R$ 6,50</p>
+                    </div>
+
+                    <button class="adicionar" data-id="3">
+                        Adicionar
+                    </button>
+
+                </div>
+
+                <div class="produto">
+                    <div>
+                        <h3>Café</h3>
+                        <p>R$ 18,00</p>
+                    </div>
+
+                    <button class="adicionar" data-id="4">
+                        Adicionar
+                    </button>
+
+                </div>
+
+                <div class="produto">
+                    <div>
+                        <h3>Refrigerante</h3>
+                        <p>R$ 8,00</p>
+                    </div>
+
+                    <button class="adicionar" data-id="5">
+                        Adicionar
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Carrinho -->
+
+        <section class="carrinho">
+
+            <h2>Carrinho</h2>
+
+            <div id="itensCarrinho">
+
+                <!-- Exemplo -->
+
+                <!--
+
+                <div class="item">
+
+                    <span>Arroz</span>
+
+                    <div class="acoes">
+
+                        <button>-</button>
+
+                        <span>1</span>
+
+                        <button>+</button>
+
+                        <button class="remover">
+                            🗑
+                        </button>
+
+                    </div>
+
+                </div>
+
+                -->
+
+            </div>
+
+            <div class="cupom">
+
+                <input
+                    type="text"
+                    placeholder="Cupom"
+                    id="cupom">
+
+                <button id="btnCupom">
+                    Aplicar
+                </button>
+
+            </div>
+
+            <div class="resumo">
+
+                <p>Itens <span id="qtdItens">0</span></p>
+
+                <p>Subtotal <span id="subtotal">R$ 0,00</span></p>
+
+                <p>Desconto <span id="desconto">0%</span></p>
+
+                <h3>Total <span id="total">R$ 0,00</span></h3>
+
+            </div>
+
+            <button id="finalizar">
+                Finalizar Compra
+            </button>
+
+        </section>
+
+    </main>
+
+</div>
+
+<div id="modal">
+
+    <div class="caixaModal">
+
+        <h2>Compra realizada!</h2>
+
+        <p id="numeroPedido">
+
+            Pedido #00000
+
+        </p>
+
+        <button id="fecharModal">
+
+            Fechar
+
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
