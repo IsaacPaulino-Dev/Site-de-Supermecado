@@ -302,3 +302,140 @@ main{
     cursor:pointer;
 
 }
+
+@media (max-width:1024px){
+
+.container{
+    width:95%;
+    padding:30px 20px;
+}
+
+main{
+    grid-template-columns:1fr 360px;
+    gap:25px;
+}
+
+header h1{
+    font-size:2rem;
+}
+
+}
+
+@media (max-width:768px){
+
+.container{
+    width:100%;
+    padding:20px;
+}
+
+main{
+    grid-template-columns:1fr;
+}
+
+.produtos,
+.carrinho{
+    width:100%;
+}
+
+header{
+    margin-bottom:25px;
+}
+
+header h1{
+    font-size:1.8rem;
+}
+
+header p{
+    font-size:.95rem;
+}
+
+.produto{
+    padding:15px;
+}
+
+.produto h3{
+    font-size:1rem;
+}
+
+.produto p{
+    font-size:.9rem;
+}
+
+.adicionar{
+    padding:10px 15px;
+}
+
+.item{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:12px;
+}
+
+.acoes{
+    width:100%;
+    justify-content:space-between;
+}
+
+.cupom{
+    flex-direction:column;
+}
+
+.cupom button{
+    width:100%;
+}
+
+#finalizar{
+    font-size:1rem;
+}
+
+}
+
+@media (max-width:480px){
+
+.container{
+    padding:15px;
+}
+
+header h1{
+    font-size:1.5rem;
+}
+
+header p{
+    font-size:.9rem;
+}
+
+.produtos,
+.carrinho{
+    padding:18px;
+}
+
+.produto{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:15px;
+}
+
+.adicionar{
+    width:100%;
+}
+
+.acoes{
+    gap:8px;
+}
+
+.acoes button{
+    width:32px;
+    height:32px;
+}
+
+.resumo p,
+.resumo h3{
+    font-size:.95rem;
+}
+
+.caixaModal{
+    width:90%;
+    padding:25px;
+}
+
+}
